@@ -1,0 +1,19 @@
+body {
+  background: linear-gradient(120deg, #e0eafc 60%, #cfdef3 100%);
+  font-family: "Inter", sans-serif;
+  color: #222e3c;
+}
+
+.App {
+  max-width: 1050px;
+  margin: 0 auto;
+  padding: 20px 0;
+}
+
+h1 {
+  font-size: 2.7em;
+  color: #1976d2;
+  font-weight: 900;
+  text-align: center;
+  margin-bottom: 40px;
+}
